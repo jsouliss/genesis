@@ -47,8 +47,9 @@
     "drizzle-kit": "^0.31.10",
     "prettier": "^3.6.2",
     "typescript": "^6.0.3",
-    "vite": "^8.0.13",
+    "vite": "^8.3.4",
     "vite-plugin-svgr": "^5.2.0",
-    "wrangler": "^4.104.0"
+
+    "wrangler": "^4.154.0"
   }
 }

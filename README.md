@@ -1,45 +1,43 @@
 ```
-  ________                            .__        
+  ________                            .__
  /  _____/  ____   ____   ____   _____|__| ______
 /   \  ____/ __ \ /    \_/ __ \ /  ___/  |/  ___/
-\    \_\  \  ___/|   |  \  ___/ \___ \|  |\___ \ 
+\    \_\  \  ___/|   |  \  ___/ \___ \|  |\___ \
  \______  /\___  >___|  /\___  >____  >__/____  >
-        \/     \/     \/     \/     \/        \/ 
+        \/     \/     \/     \/     \/        \/
 ```
 
 ---
 
 [![genesis.blog uptime badge](https://uptime.betterstack.com/status-badges/v2/monitor/2atqo.svg)](https://uptime.betterstack.com/?utm_source=status_badge)
 
-- This project involves the development of my personal website https://gsoulis.blog, which is hosted on an AWS EC2
-  instance.
+## Overview
 
----
+- This project involves the development of my personal website https://gsoulis.blog, which is hosted on Cloudflare using Cloudflare Workers.
 
-- The EC2 instance is fronted by Cloudflare, which provides DNS management, reverse proxy, CDN, and DDoS protection.
+## Tech Stack
 
-- NGINX serves the static React application on the backend.
+- **Frontend**: The UI build tools we used consist of Vite, TypeScript, and React.
+- **Backend**: The API framework consists of Hono running on the Cloudflare Worker, `/api/posts`.
+- **Database**: The Neon Postgres DB via Drizzle ORM, accessed through Cloudflare Hyperdrive.
 
-- Certbot has been configured to enable HTTPS rather than just HTTP for secure connections.
+## Architecture
 
----
+- Cloudflare provides DNS management, reverse proxy, CDN, and DDoS protection.
+- The Cloudflare Worker serves the static React application, which is accessible 24/7. This no longer requires automated server shutdowns and power-ons as a result.
+- Cloudflare handles the SSL certificates, which are automated, with no setup needed.
 
-- Lambda functions and CloudWatch events have been implemented to automate the server shutdown and bootup process.
+## Purpose
 
-    - This will occur daily from 12 PM PDT to 7 AM PDT to save costs.
+- The site will feature all projects I have worked on that I have not yet posted or shared, as well as projects I am currently working on.
 
----
-
-- The site will feature all projects I have worked on that I have not yet posted or shared, as well as projects I am
-  currently working on.
+## Contact
 
 - For additional information, please contact me at **jsoulis@pm.me**
-
 - Thank you, and I hope you enjoy your stay :D
 
----
+## Preview
 
 - Home page preview:
 
 ![Homepage Screenshot](./src/assets/images/Home-Page_v2.png)
-

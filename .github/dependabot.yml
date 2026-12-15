@@ -4,7 +4,7 @@ updates:
     directory: "/" # package.json located in repo's root directory 
     schedule:
       interval: "weekly"
-    groups: 
+    groups:
       npm-dependencies:
         patterns:
           - "*"

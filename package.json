@@ -7,10 +7,10 @@
     "@testing-library/react": "^16.3.3",
     "@testing-library/user-event": "^14.6.15",
     "aos": "^2.3.4",
-    "drizzle-orm": "^0.45.2",
-    "hono": "^4.13.26",
-    "pg": "^8.21.0",
-    "react-router": "^7.18.5",
+    "drizzle-orm": "^0.45.4",
+    "hono": "^5.0.3",
+    "pg": "^8.23.1",
+    "react-router": "^8.5.5",
     "react": "^19.3.1",
     "react-markdown": "^10.1.0",
     "react-dom": "^19.3.1",
@@ -36,17 +36,17 @@
   },
   "devDependencies": {
     "@types/aos": "^3.0.8",
-    "@types/node": "^25.9.1",
-    "@types/pg": "^8.20.0",
-    "dotenv": "^17.4.2",
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "dotenv": "^18.0.10",
     "drizzle-kit": "^0.31.10",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.1",
     "prettier": "^3.10.2",
-    "typescript": "^7.0.2",
-    "vite": "^8.4.2",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4",
     "vite-plugin-svgr": "^5.2.0",
-    "wrangler": "^4.173.1"
+    "wrangler": "^4.176.0"
   }
 }

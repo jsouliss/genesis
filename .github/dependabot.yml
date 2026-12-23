@@ -8,3 +8,6 @@ updates:
       npm-dependencies:
         patterns:
           - "*"
+        update-types: # Major packages get a separate PR
+          - "minor"
+          - "patch"
